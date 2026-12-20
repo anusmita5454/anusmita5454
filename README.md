@@ -1,10 +1,12 @@
 # Hi, I'm Anusmita Dey 👋
 
-BCA student in Bankura, West Bengal, learning AI, machine learning, and software development.
+BCA student in Bankura, West Bengal, building skills in programming and AI.
 
-## Currently
-- Learning Python, machine learning, and FastAPI
-- Exploring computer vision with OpenCV
+## Currently learning
+- C
+- Python
+- Java
+- Machine Learning
 
 ## Let's connect
 [LinkedIn](https://www.linkedin.com/in/anusmita5454/)
