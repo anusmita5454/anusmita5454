@@ -26,5 +26,11 @@ BCA student in Bankura, West Bengal, building skills in programming and AI.
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
+## GitHub stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anusmita5454&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anusmita5454&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
 ## Let's connect
 [LinkedIn](https://www.linkedin.com/in/anusmita5454/)
